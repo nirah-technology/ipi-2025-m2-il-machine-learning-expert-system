@@ -1,0 +1,2 @@
+R1 : IF (cote=3(Combien de coté ?)) THEN Triangle
+R2 : IF (Triangle AND Angle Droit(Est-ce la figure a une angle droit ?)) THEN Tirangle Rectangle
