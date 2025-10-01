@@ -1,4 +1,4 @@
-package fr.ipi.ia;
+package fr.ipi.ia.facts;
 
 import java.util.ArrayList;
 import java.util.List;

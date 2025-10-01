@@ -1,8 +1,10 @@
-package fr.ipi.ia;
+package fr.ipi.ia.facts;
+
+import fr.ipi.ia.Question;
 
 public final class BooleanFact extends AbstractFact<Boolean> {
 
-    public BooleanFact(final String name, final Boolean value, final int level, final String question) {
+    public BooleanFact(final String name, final Boolean value, final int level, final Question question) {
         super(name, value, level, question);
     }
 

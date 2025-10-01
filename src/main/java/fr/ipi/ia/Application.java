@@ -3,12 +3,15 @@ package fr.ipi.ia;
 import java.io.Console;
 import java.util.List;
 
+import fr.ipi.ia.facts.Fact;
+import fr.ipi.ia.rules.Rule;
+
 public class Application implements UserInterface {
 
     @Override
-    public int askIntegerValue(String question) {
+    public int askIntegerValue(Question question) {
         final Console console = System.console();
-        console.printf(question);
+        console.printf(question.text());
         String userValueAsString = console.readLine();
         int userValue;
         try {
@@ -20,9 +23,9 @@ public class Application implements UserInterface {
     }
 
     @Override
-    public boolean askBooleanValue(String question) {
+    public boolean askBooleanValue(Question question) {
         final Console console = System.console();
-        console.printf(question);
+        console.printf(question.text());
         String[] allowedValues = {
             "oui",
             "non"

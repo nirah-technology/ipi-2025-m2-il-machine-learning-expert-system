@@ -1,10 +1,12 @@
-package fr.ipi.ia;
+package fr.ipi.ia.facts;
+
+import fr.ipi.ia.Question;
 
 public abstract class AbstractFact<T> implements Fact {
     protected String name;
     protected T value;
     protected int level;
-    protected String question;
+    protected Question question;
 
     /**
      * @param name
@@ -12,7 +14,7 @@ public abstract class AbstractFact<T> implements Fact {
      * @param level
      * @param question
      */
-    public AbstractFact(final String name, final T value, final int level, final String question) {
+    public AbstractFact(final String name, final T value, final int level, final Question question) {
         this.name = name;
         this.value = value;
         this.level = level;
@@ -40,7 +42,7 @@ public abstract class AbstractFact<T> implements Fact {
     }
 
     @Override
-    public String getQuestion() {
+    public Question getQuestion() {
         return this.question;
     }
 
